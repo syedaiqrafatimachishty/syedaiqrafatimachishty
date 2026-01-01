@@ -10,37 +10,37 @@ I’m a professional Web Designer and Developer based in Pakistan, specializing 
 ## 📸 Website Preview
 
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/935785db4564fcbb71f65edd46d975151d7e8f89/WordPress/Real%20Estate.PNG)](https://thehagroup.co/)  
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/WordPress/Real%20Estate.PNG)](https://thehagroup.co/)  
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/935785db4564fcbb71f65edd46d975151d7e8f89/WordPress/Crafto.png)](https://crafto.themezaa.com/decor-store/)  
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/WordPress/Crafto.png)](https://crafto.themezaa.com/decor-store/)  
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/935785db4564fcbb71f65edd46d975151d7e8f89/WordPress/Galvin.png)](https://galvinrestaurants.com/)  
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/WordPress/Galvin.png)](https://galvinrestaurants.com/)  
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/935785db4564fcbb71f65edd46d975151d7e8f89/WordPress/Construction.png)](https://www.takeoffsoftware.com/)  
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/WordPress/Construction.png)](https://www.takeoffsoftware.com/)  
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/935785db4564fcbb71f65edd46d975151d7e8f89/WordPress/Fuze.png)](https://www.fuzeshapes.com/en/projects/exelero/) 
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/WordPress/Fuze.png)](https://www.fuzeshapes.com/en/projects/exelero/) 
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/29f400ca6accdbe3ac538bde5d1653ebea207409/shopify/shopify.png)](https://www.allbirds.com/)
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/shopify/shopify.png)](https://www.allbirds.com/)
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/shopify/shopify1.png)](https://shop.drinkwookwater.com/) 
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/shopify/shopify1.png)](https://shop.drinkwookwater.com/) 
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/shopify/shopify10.png)](https://livso.com/)
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/shopify/shopify10.png)](https://livso.com/)
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/shopify/shopify6.png)](https://balarajewelry.com/)
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/shopify/shopify6.png)](https://balarajewelry.com/)
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/webdesign/webdesign.png)](https://www.blockhouseresidential.com/)
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/webdesign/webdesign.png)](https://www.blockhouseresidential.com/)
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/webdesign/webdesign1.png)](https://www.gensler.com/)
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/webdesign/webdesign1.png)](https://www.gensler.com/)
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/wix/wix.png)](https://www.redbamboo-nyc.com/)
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/wix/wix.png)](https://www.redbamboo-nyc.com/)
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/wix/wix1.png)](https://www.blacksheepbikes.com/)
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/wix/wix1.png)](https://www.blacksheepbikes.com/)
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/wix/wix2.png)](https://www.studio-chocolate.co.uk/)
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/wix/wix2.png)](https://www.studio-chocolate.co.uk/)
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/ui%20%26%20ux/ui%205.png)](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/ui%20%26%20ux/ui%205.png)
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/ui%20%26%20ux/ui%205.png)](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/ui%20%26%20ux/ui%205.png)
 
-[![Homepage](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/ui%20%26%20ux/ui%207.png)](https://github.com/syedaiqrafatimachishty-dev/project/blob/b4f0f26440cc78fae86bcd7c2a88ba5c76d0e3ff/ui%20%26%20ux/ui%207.png)
+[![Homepage](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/ui%20%26%20ux/ui%207.png)](https://github.com/syedaiqrafatimachishty/syedaiqrafatimachishty/blob/f026f9bfdbf04dd3e06f7f8b75cd67d968f1a9df/ui%20%26%20ux/ui%207.png)
 
 
 
